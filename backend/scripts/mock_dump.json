@@ -1,0 +1,723 @@
+{
+ "CATEGORIES": [
+  {
+   "id": 1,
+   "name": "数码电子",
+   "emoji": "💻",
+   "sort": 1,
+   "enabled": true
+  },
+  {
+   "id": 2,
+   "name": "书籍教材",
+   "emoji": "📚",
+   "sort": 2,
+   "enabled": true
+  },
+  {
+   "id": 3,
+   "name": "生活用品",
+   "emoji": "🛏️",
+   "sort": 3,
+   "enabled": true
+  },
+  {
+   "id": 4,
+   "name": "运动户外",
+   "emoji": "🏀",
+   "sort": 4,
+   "enabled": true
+  },
+  {
+   "id": 5,
+   "name": "服饰鞋包",
+   "emoji": "👕",
+   "sort": 5,
+   "enabled": true
+  },
+  {
+   "id": 6,
+   "name": "美妆个护",
+   "emoji": "🧴",
+   "sort": 6,
+   "enabled": true
+  },
+  {
+   "id": 7,
+   "name": "乐器文娱",
+   "emoji": "🎸",
+   "sort": 7,
+   "enabled": true
+  },
+  {
+   "id": 8,
+   "name": "其他杂货",
+   "emoji": "📦",
+   "sort": 8,
+   "enabled": true
+  }
+ ],
+ "USERS": [
+  {
+   "id": 1,
+   "student_no": "20221101",
+   "nickname": "陈小豪",
+   "real_name": "陈家豪",
+   "email": "chenjh@campus.edu.cn",
+   "college": "人工智能学院",
+   "trade_place": "图书馆前",
+   "grade": "2022 级",
+   "avatar_text": "陈",
+   "credit_score": 96,
+   "role": "student",
+   "status": "active",
+   "bio": "毕业季清仓，宿舍东西都在出，可小刀。",
+   "joined_at": 1760498956715,
+   "verified": true
+  },
+  {
+   "id": 2,
+   "student_no": "20213102",
+   "nickname": "小雨点",
+   "real_name": "林小雨",
+   "email": "linxy@campus.edu.cn",
+   "college": "文法学院",
+   "trade_place": "一食堂前",
+   "grade": "2021 级",
+   "avatar_text": "林",
+   "credit_score": 99,
+   "role": "student",
+   "status": "active",
+   "bio": "出闲置书籍和护肤品，都是自用正品。",
+   "joined_at": 1744082956715,
+   "verified": true
+  },
+  {
+   "id": 3,
+   "student_no": "20231003",
+   "nickname": "梓涵",
+   "real_name": "王梓涵",
+   "email": "wangzh@campus.edu.cn",
+   "college": "智能建造学院",
+   "trade_place": "2号楼前",
+   "grade": "2023 级",
+   "avatar_text": "王",
+   "credit_score": 92,
+   "role": "student",
+   "status": "active",
+   "bio": "爱好骑行和摄影，闲置装备不定期更新。",
+   "joined_at": 1774322956715,
+   "verified": true
+  },
+  {
+   "id": 4,
+   "student_no": "20201109",
+   "nickname": "一鸣",
+   "real_name": "赵一鸣",
+   "email": "zhaoym@campus.edu.cn",
+   "college": "食品工程学院",
+   "trade_place": "菜鸟驿站前",
+   "grade": "2020 级",
+   "avatar_text": "赵",
+   "credit_score": 78,
+   "role": "student",
+   "status": "limited",
+   "bio": "即将毕业，很多东西低价出。",
+   "joined_at": 1719026956715,
+   "verified": true
+  },
+  {
+   "id": 5,
+   "student_no": "20220744",
+   "nickname": "思远",
+   "real_name": "刘思远",
+   "email": "liusy@campus.edu.cn",
+   "college": "教师教育学院",
+   "trade_place": "图书馆前",
+   "grade": "2022 级",
+   "avatar_text": "刘",
+   "credit_score": 95,
+   "role": "student",
+   "status": "active",
+   "bio": "考研上岸，资料全出。",
+   "joined_at": 1762226956715,
+   "verified": true
+  },
+  {
+   "id": 99,
+   "student_no": "ADMIN001",
+   "nickname": "平台管理员",
+   "real_name": "张老师",
+   "email": "admin@campus.edu.cn",
+   "college": "学生工作部",
+   "trade_place": "图书馆前",
+   "grade": "—",
+   "avatar_text": "管",
+   "credit_score": 100,
+   "role": "admin",
+   "status": "active",
+   "bio": "负责商品审核、举报处置与分类维护。",
+   "joined_at": 1693106956715,
+   "verified": true
+  }
+ ],
+ "ITEMS": [
+  {
+   "id": 101,
+   "seller_id": 2,
+   "title": "iPad Air 4 64G 深空灰 带笔和键盘",
+   "description": "大三买的，一直贴膜带壳使用，屏幕无划痕，电池健康 88%。\n含 Apple Pencil 二代（笔尖换过一次）和第三方妙控键盘，看网课记笔记很够用。\n毕业换新出，可当面验机，图书馆前或一食堂前都行。",
+   "price": 1680,
+   "original_price": 4399,
+   "category": "数码电子",
+   "condition": "轻微使用痕迹",
+   "images": 1,
+   "image_urls": [
+    "/images/items/101.jpg"
+   ],
+   "trade_place": "图书馆前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 428,
+   "favorite_count": 36,
+   "created_at": 1796768956715,
+   "updated_at": 1796768956715
+  },
+  {
+   "id": 102,
+   "seller_id": 5,
+   "title": "考研数学全套资料 张宇 1000 题 + 真题",
+   "description": "2025 考研数学一，已上岸，全套转给学弟学妹。\n张宇基础 30 讲、1000 题、真题大全解，笔记做在便利贴上，可以撕掉。\n打包价，单买也可以聊。",
+   "price": 65,
+   "original_price": 210,
+   "category": "书籍教材",
+   "condition": "轻微使用痕迹",
+   "images": 1,
+   "image_urls": [
+    "/images/items/102.jpg"
+   ],
+   "trade_place": "一食堂前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 206,
+   "favorite_count": 18,
+   "created_at": 1796754556715,
+   "updated_at": 1796754556715
+  },
+  {
+   "id": 103,
+   "seller_id": 3,
+   "title": "捷安特 ATX 660 山地车 27 速 M 码",
+   "description": "大二买的，骑了两年，定期保养上油。\n刹车和变速都正常，车锁和打气筒一起送。\n只出本校，可约在 5 号楼前看车。",
+   "price": 680,
+   "original_price": 1980,
+   "category": "运动户外",
+   "condition": "明显使用痕迹",
+   "images": 2,
+   "image_urls": [
+    "/images/items/103.jpg",
+    "/images/items/103b.jpg"
+   ],
+   "trade_place": "2号楼前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 512,
+   "favorite_count": 44,
+   "created_at": 1796693356715,
+   "updated_at": 1796693356715
+  },
+  {
+   "id": 104,
+   "seller_id": 1,
+   "title": "罗技 MX Master 3S 无线鼠标",
+   "description": "自用一年，功能全部正常，滚轮静音，附原装接收器和 Type-C 线。\n因为换了轨迹球出掉，成色很好。",
+   "price": 320,
+   "original_price": 699,
+   "category": "数码电子",
+   "condition": "几乎全新",
+   "images": 1,
+   "image_urls": [
+    "/images/items/104.jpg"
+   ],
+   "trade_place": "图书馆前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 158,
+   "favorite_count": 12,
+   "created_at": 1796614156715,
+   "updated_at": 1796614156715
+  },
+  {
+   "id": 105,
+   "seller_id": 2,
+   "title": "宿舍小冰箱 45L 静音款",
+   "description": "毕业带不走，制冷正常，声音很小，放宿舍用刚好。\n自提，东区 6 号楼，需要自己搬一下。",
+   "price": 180,
+   "original_price": 499,
+   "category": "生活用品",
+   "condition": "轻微使用痕迹",
+   "images": 1,
+   "image_urls": [
+    "/images/items/105.jpg"
+   ],
+   "trade_place": "1号楼前",
+   "status": "reserved",
+   "reject_reason": "",
+   "views": 331,
+   "favorite_count": 27,
+   "created_at": 1796527756715,
+   "updated_at": 1796758156715
+  },
+  {
+   "id": 106,
+   "seller_id": 3,
+   "title": "Nike Air Force 1 白色 42 码",
+   "description": "买了穿了三次，尺码偏大不合脚。已清洗，鞋盒还在。\n支持当面看鞋，假一赔十。",
+   "price": 380,
+   "original_price": 799,
+   "category": "服饰鞋包",
+   "condition": "几乎全新",
+   "images": 2,
+   "image_urls": [
+    "/images/items/106.jpg",
+    "/images/items/106b.jpg"
+   ],
+   "trade_place": "菜鸟驿站前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 274,
+   "favorite_count": 21,
+   "created_at": 1796493196715,
+   "updated_at": 1796493196715
+  },
+  {
+   "id": 107,
+   "seller_id": 5,
+   "title": "雅马哈 F310 民谣吉他 41 寸",
+   "description": "大一开始学，后来忙就没弹了，一直放在琴包里。\n音准正常，琴颈无变形，送变调夹、背带和备用弦。",
+   "price": 420,
+   "original_price": 1080,
+   "category": "乐器文娱",
+   "condition": "轻微使用痕迹",
+   "images": 1,
+   "image_urls": [
+    "/images/items/107.jpg"
+   ],
+   "trade_place": "5号楼前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 189,
+   "favorite_count": 15,
+   "created_at": 1796441356715,
+   "updated_at": 1796441356715
+  },
+  {
+   "id": 108,
+   "seller_id": 4,
+   "title": "台灯 + 床上书桌 打包出",
+   "description": "毕业清仓，护眼台灯三档调光，床上书桌可折叠。\n两件一起 60，单要台灯 40。",
+   "price": 60,
+   "original_price": 168,
+   "category": "生活用品",
+   "condition": "明显使用痕迹",
+   "images": 1,
+   "image_urls": [
+    "/images/items/108.jpg"
+   ],
+   "trade_place": "北区 7 号宿舍楼下",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 96,
+   "favorite_count": 6,
+   "created_at": 1796389516715,
+   "updated_at": 1796389516715
+  },
+  {
+   "id": 109,
+   "seller_id": 2,
+   "title": "兰蔻小黑瓶精华 30ml 剩九成",
+   "description": "专柜购买有小票，用了两三次，日期到 2027 年。\n皮肤不合适出掉，可当面看批号。",
+   "price": 260,
+   "original_price": 760,
+   "category": "美妆个护",
+   "condition": "几乎全新",
+   "images": 1,
+   "image_urls": [
+    "/images/items/109.jpg"
+   ],
+   "trade_place": "菜鸟驿站前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 143,
+   "favorite_count": 11,
+   "created_at": 1796337676715,
+   "updated_at": 1796337676715
+  },
+  {
+   "id": 110,
+   "seller_id": 1,
+   "title": "考研英语一 黄皮书真题 2010-2024",
+   "description": "做完了阅读部分，答案册完整，作文部分没写过。\n适合用来二刷和看解析。",
+   "price": 35,
+   "original_price": 128,
+   "category": "书籍教材",
+   "condition": "明显使用痕迹",
+   "images": 1,
+   "image_urls": [
+    "/images/items/110.jpg"
+   ],
+   "trade_place": "图书馆前",
+   "status": "pending",
+   "reject_reason": "",
+   "views": 0,
+   "favorite_count": 0,
+   "created_at": 1796784556715,
+   "updated_at": 1796784556715
+  },
+  {
+   "id": 111,
+   "seller_id": 3,
+   "title": "索尼 WH-1000XM4 头戴降噪耳机",
+   "description": "去年双十一买的，通勤和自习用。\n耳罩无脱皮，降噪正常，附收纳包和音频线。",
+   "price": 890,
+   "original_price": 2299,
+   "category": "数码电子",
+   "condition": "轻微使用痕迹",
+   "images": 2,
+   "image_urls": [
+    "/images/items/111.jpg",
+    "/images/items/111b.jpg"
+   ],
+   "trade_place": "2号楼前",
+   "status": "on_sale",
+   "reject_reason": "",
+   "views": 367,
+   "favorite_count": 31,
+   "created_at": 1796268556715,
+   "updated_at": 1796268556715
+  },
+  {
+   "id": 112,
+   "seller_id": 5,
+   "title": "迪卡侬瑜伽垫 183×61cm 加厚",
+   "description": "买来练了不到十次，一直卷着放。已擦洗消毒。",
+   "price": 25,
+   "original_price": 79,
+   "category": "运动户外",
+   "condition": "几乎全新",
+   "images": 1,
+   "image_urls": [
+    "/images/items/112.jpg"
+   ],
+   "trade_place": "5号楼前",
+   "status": "sold",
+   "reject_reason": "",
+   "views": 88,
+   "favorite_count": 4,
+   "created_at": 1796009356715,
+   "updated_at": 1796614156715
+  },
+  {
+   "id": 113,
+   "seller_id": 4,
+   "title": "全新未拆 保温杯 500ml",
+   "description": "活动发的奖品，用不上，便宜出。",
+   "price": 30,
+   "original_price": 89,
+   "category": "其他杂货",
+   "condition": "全新",
+   "images": 1,
+   "image_urls": [
+    "/images/items/113.jpg"
+   ],
+   "trade_place": "一食堂前",
+   "status": "pending",
+   "reject_reason": "",
+   "views": 0,
+   "favorite_count": 0,
+   "created_at": 1796779756715,
+   "updated_at": 1796779756715
+  },
+  {
+   "id": 114,
+   "seller_id": 4,
+   "title": "校外代购 各类商品均可 价格私聊",
+   "description": "非校内二手物品，代购跑腿类服务。\n有意向站内私信联系。",
+   "price": 200,
+   "original_price": 0,
+   "category": "其他杂货",
+   "condition": "全新",
+   "images": 1,
+   "image_urls": [
+    "/images/items/114.jpg"
+   ],
+   "trade_place": "3 号教学楼大厅",
+   "status": "pending",
+   "reject_reason": "",
+   "views": 0,
+   "favorite_count": 0,
+   "created_at": 1796776156715,
+   "updated_at": 1796776156715
+  },
+  {
+   "id": 115,
+   "seller_id": 1,
+   "title": "人体工学椅 网面透气 可躺",
+   "description": "去年买的，坐感很好，因为要毕业了出掉。自提。",
+   "price": 260,
+   "original_price": 899,
+   "category": "生活用品",
+   "condition": "轻微使用痕迹",
+   "images": 1,
+   "image_urls": [
+    "/images/items/115.jpg"
+   ],
+   "trade_place": "1号楼前",
+   "status": "rejected",
+   "reject_reason": "图片与描述不匹配，请补充实物照片后重新提交",
+   "views": 12,
+   "favorite_count": 0,
+   "created_at": 1796527756715,
+   "updated_at": 1796614156715
+  }
+ ],
+ "FAVORITES": [
+  {
+   "user_id": 1,
+   "item_id": 101,
+   "created_at": 1796772556715
+  },
+  {
+   "user_id": 1,
+   "item_id": 103,
+   "created_at": 1796714956715
+  },
+  {
+   "user_id": 1,
+   "item_id": 111,
+   "created_at": 1796614156715
+  }
+ ],
+ "CONVERSATIONS": [
+  {
+   "id": 1,
+   "item_id": 101,
+   "buyer_id": 1,
+   "seller_id": 2,
+   "updated_at": 1796786236715,
+   "messages": [
+    {
+     "id": 1,
+     "sender_id": 1,
+     "content": "同学你好，iPad 还在吗？电池健康多少呀",
+     "created_at": 1796781556715,
+     "read": true
+    },
+    {
+     "id": 2,
+     "sender_id": 2,
+     "content": "在的，电池 88%，一直贴膜用，屏幕没有划痕",
+     "created_at": 1796782276715,
+     "read": true
+    },
+    {
+     "id": 3,
+     "sender_id": 1,
+     "content": "键盘是原装的吗？可以约明天下午图书馆看机吗",
+     "created_at": 1796784556715,
+     "read": true
+    },
+    {
+     "id": 4,
+     "sender_id": 2,
+     "content": "键盘是第三方的妙控款，手感还不错。明天下午三点图书馆前可以",
+     "created_at": 1796786236715,
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "item_id": 105,
+   "buyer_id": 1,
+   "seller_id": 2,
+   "updated_at": 1796758156715,
+   "messages": [
+    {
+     "id": 1,
+     "sender_id": 1,
+     "content": "冰箱还在吗？能便宜点不",
+     "created_at": 1796754556715,
+     "read": true
+    },
+    {
+     "id": 2,
+     "sender_id": 2,
+     "content": "已经有人预订了，如果他不要我再联系你哈",
+     "created_at": 1796758156715,
+     "read": true
+    }
+   ]
+  }
+ ],
+ "TRADES": [
+  {
+   "id": 1,
+   "item_id": 105,
+   "buyer_id": 3,
+   "seller_id": 2,
+   "status": "intent",
+   "note": "约周六上午 1 号楼前自提",
+   "created_at": 1796750956715,
+   "completed_at": null
+  },
+  {
+   "id": 2,
+   "item_id": 112,
+   "buyer_id": 1,
+   "seller_id": 5,
+   "status": "completed",
+   "note": "5 号楼前当面交易，已验货",
+   "created_at": 1796354956715,
+   "completed_at": 1796614156715
+  },
+  {
+   "id": 3,
+   "item_id": 104,
+   "buyer_id": 3,
+   "seller_id": 1,
+   "status": "confirmed",
+   "note": "周三中午一食堂前",
+   "created_at": 1796678956715,
+   "completed_at": null
+  }
+ ],
+ "REVIEWS": [
+  {
+   "id": 1,
+   "trade_id": 2,
+   "from_user_id": 1,
+   "to_user_id": 5,
+   "rating": 5,
+   "content": "东西和描述一致，人也很好，提前到了约定地点。",
+   "tags": [
+    "描述相符",
+    "准时"
+   ],
+   "created_at": 1796614156715
+  },
+  {
+   "id": 2,
+   "trade_id": 2,
+   "from_user_id": 5,
+   "to_user_id": 1,
+   "rating": 5,
+   "content": "爽快，付款及时。",
+   "tags": [
+    "沟通顺畅"
+   ],
+   "created_at": 1796617756715
+  },
+  {
+   "id": 3,
+   "trade_id": 91,
+   "from_user_id": 2,
+   "to_user_id": 1,
+   "rating": 5,
+   "content": "买家很好沟通，交易很顺利。",
+   "tags": [
+    "沟通顺畅",
+    "守约"
+   ],
+   "created_at": 1793330956715
+  },
+  {
+   "id": 4,
+   "trade_id": 92,
+   "from_user_id": 3,
+   "to_user_id": 1,
+   "rating": 4,
+   "content": "东西不错，就是约时间改了一次。",
+   "tags": [
+    "描述相符"
+   ],
+   "created_at": 1789183756715
+  }
+ ],
+ "REPORTS": [
+  {
+   "id": 1,
+   "reporter_id": 2,
+   "target_type": "item",
+   "target_id": 114,
+   "reason": "违规内容",
+   "detail": "该商品并非实物，属于平台不允许发布的服务类内容，请核实处理。",
+   "status": "pending",
+   "result": "",
+   "created_at": 1796777956715
+  },
+  {
+   "id": 2,
+   "reporter_id": 3,
+   "target_type": "user",
+   "target_id": 4,
+   "reason": "虚假交易",
+   "detail": "约好交易后一直不到场，消息也不回，怀疑是恶意占位。",
+   "status": "processing",
+   "result": "",
+   "created_at": 1796693356715
+  },
+  {
+   "id": 3,
+   "reporter_id": 5,
+   "target_type": "item",
+   "target_id": 108,
+   "reason": "描述不实",
+   "detail": "台灯实际只有两档调光，和描述的三档不一致。",
+   "status": "done",
+   "result": "已联系卖家修改描述，商品保持上架。",
+   "created_at": 1796441356715
+  }
+ ],
+ "PLACES": [
+  "图书馆前",
+  "一食堂前",
+  "二食堂前",
+  "1号楼前",
+  "2号楼前",
+  "5号楼前",
+  "菜鸟驿站前"
+ ],
+ "COLLEGES": [
+  "人工智能学院",
+  "教师教育学院",
+  "马克思主义学院",
+  "食品工程学院",
+  "文法学院",
+  "体育学院",
+  "音乐与舞蹈学院",
+  "智能建造学院",
+  "地理与旅游学院"
+ ],
+ "CONDITIONS": [
+  "全新",
+  "几乎全新",
+  "轻微使用痕迹",
+  "明显使用痕迹"
+ ],
+ "REPORT_REASONS": [
+  "违规内容",
+  "虚假交易",
+  "描述不实",
+  "辱骂骚扰",
+  "疑似诈骗",
+  "其他"
+ ],
+ "REVIEW_TAGS": [
+  "描述相符",
+  "沟通顺畅",
+  "准时",
+  "态度友好",
+  "价格合理"
+ ]
+}

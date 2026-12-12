@@ -1,0 +1,58 @@
+# ============================================================
+# 校园二手交易平台 · 仓库忽略规则
+# 目的：只提交「源码 + SQL + 部署脚本 + 文档」，不提交依赖、
+#       构建产物、本地数据、密钥以及课设排版中间产物
+# ============================================================
+
+# ---------- 前端 ----------
+node_modules/
+campus-market-frontend/dist/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- 本地配置与数据（含密钥，绝不入库）----------
+backend/.env
+.env.local
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.sqlite3-journal
+*.db
+
+# ---------- 日志 ----------
+*.log
+logs/
+
+# ---------- 发布产物 ----------
+deploy/*.tar.gz
+deploy/*.zip
+
+# ---------- 课设文档与排版中间产物（不属于应用源码）----------
+*.docx
+*.pdf
+shots/
+image/
+gen_figs.py
+gen_figs_ch6.py
+rewrite_ch4.py
+rewrite_ch5.py
+fix_ch5_layout.py
+图片补充提示词_建议5张.md
+图表设计说明_建议5张.md
+
+# ---------- 编辑器 / 系统 / 工具 ----------
+.workbuddy/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
